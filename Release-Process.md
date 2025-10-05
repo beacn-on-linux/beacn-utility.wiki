@@ -15,3 +15,9 @@ This is mostly for my records, to make sure everything goes smoothly, but these 
 ## Beacn Utility Repo
 1) Run the [Deployment](https://github.com/beacn-on-linux/beacn-utility-repo/actions/workflows/deploy.yml) workflow
 
+## AUR
+1) Download the .tar.gz from the Utility release, and obtain the `sha512sum`
+2) Edit PKGBUILD, Update the `pkgver` to match the release, and update the `sha512sums` to match step 1
+3) Run `makepkg --printsrcinfo > .SRCINFO`
+4) In a different directory, copy the contents of the repo, and run a test build using `makepkg` 
+5) `git add .SRCINFO PKGBUILD`, `git commit` then `git push`
