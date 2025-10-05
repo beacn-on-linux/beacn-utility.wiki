@@ -29,3 +29,5 @@ Publishing to the Github pages can *ONLY* be performed by a GitHub Action, so ev
 It's always good to be cautious when installing any piece of software, especially if there's a potential for auto-updating to something malicious. I try as hard as I can to prevent the specific need to trust me by keeping everything as transparent as is humanly possible by using github actions to ensure there are no manual processes involved, everything is in the repository.
 
 But there's always the option to download the source code, and build the application yourself if you want to be sure!
+
+Feel free to reach out if you have any questions!
