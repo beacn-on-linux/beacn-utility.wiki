@@ -1,5 +1,3 @@
-# Beacn Mic Compliancy Mode
-
 Compliancy Mode is a special feature of the Beacn Mic that allows it to work on devices that do **not** natively support Beacn software or drivers. It essentially turns the mic into a plug-and-play USB device while retaining previously configured settings.
 
 ## Functionality
