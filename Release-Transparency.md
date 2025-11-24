@@ -16,8 +16,7 @@ The [Beacn Utility Repo](https://github.com/beacn-on-linux/beacn-utility-repo) i
 
 1. Check the Beacn Utility repository for the latest utility release
 2. Fetch the .deb and .rpm file from that release, and place them into the correct repository locations
-3. Fetch the flatpak build information from the [flatpak repository](https://github.com/beacn-on-linux/beacn-utility-flatpak)
-4. Build the flatpak from the latest release sources, and place it into the correct repository location
+3. Fetch the flatpak build from the [flatpak repository](https://github.com/beacn-on-linux/beacn-utility-flatpak)
 5. Sign all packages using the Beacn on Linux GPG Key
 6. Complete repository configuration, and upload to github pages
 
