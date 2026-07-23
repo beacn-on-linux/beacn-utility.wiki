@@ -77,6 +77,7 @@ On the 'Sources' panel, Click the + and 'Add Physical Device', call it `Discord 
 In the Router, make sure you route the Link In, so you can hear it on your Headphones, and so that it's sent to the Stream for your audience
 
 When done, your routing should look a little like this (I've removed my original Discord channel, and replaced it with Discord In):
+
 <img width="764" height="231" alt="image" src="https://github.com/user-attachments/assets/d9c9ac65-0465-426a-b833-3e486fd3bbd8" />
 
 
