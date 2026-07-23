@@ -6,8 +6,8 @@ Setting up a Linux native dual PC setup with the BEACN Studio requires a little 
 Plug the BEACN Studio USB1 port into your gaming PC. Linux should automatically identify and present the audio channels automatically (if you're not using KDE, a tool like `pwvucontrol` will help):
 
 
-<img width="415" height="344" alt="image" src="https://github.com/user-attachments/assets/44e0ba5c-16b3-4c44-b26b-c62845fd8f65" />
-<img width="244" height="341" alt="image" src="https://github.com/user-attachments/assets/fc1b934c-3225-4cff-8f7f-b2b40b898e17" />
+<img width="365" height="300" alt="image" src="https://github.com/user-attachments/assets/44e0ba5c-16b3-4c44-b26b-c62845fd8f65" />
+<img width="204" height="300" alt="image" src="https://github.com/user-attachments/assets/fc1b934c-3225-4cff-8f7f-b2b40b898e17" />
 
 
 
