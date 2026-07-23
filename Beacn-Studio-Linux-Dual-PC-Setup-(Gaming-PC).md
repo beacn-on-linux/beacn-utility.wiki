@@ -45,7 +45,7 @@ On the Target side, click the + and 'Add Physical Device'. This will be our audi
 
 So long as you've not gone too crazy, you should end up with something that looks a little like this:
 
-<img width="1566" height="916" alt="image" src="https://github.com/user-attachments/assets/b147e5ad-f43b-43d9-a861-9a2628e28d21" />
+<img width="900" height="550" alt="image" src="https://github.com/user-attachments/assets/b147e5ad-f43b-43d9-a861-9a2628e28d21" />
 
 #### Routing
 Routing is pretty common across all applications of this type, so I wont spend too much time on it here. We have some channels, so need to send them to the right place. In the case of the above example, everything except Mic Monitoring should go to the Headphones, and everything should go to the Audience Mix. If you want a VOD track, you could add a second Physical Target, attach Studio Link 2 to it, and route it like this:
