@@ -57,6 +57,16 @@ If you want your audience to hear things at a different volume to your headphone
 
 If you have a Mix Create and the Beacn Utility is running, it should behave as it would on Windows, presenting all the channels, and supporting various Mute configurations.
 
+
+
+## Streaming PC
+
+Setting up on the Streaming PC is incredibly straight forwards. For the most part, you just plug it in and go, no software, no drivers. In OBS you need to configure the Link we created previously, but that's it. So open OBS, File -> Settings, then the Audio tab:
+
+Disable all Global Audio Devices, then under 'Mic/Auxiliary Audio' select `BEACN Studio Link Link 1`, and that's it. The audio being sent to the 'Audience Mix' channel from the Gaming PC will now be received on the Streaming PC. If you want to add the VOD, you can add another Mic/Auxiliary channel (As above, I've done this with Link 2), then configure that as the twitch VOD channel.
+
+
+# Advanced
 #### Audio loopback from Streaming PC
 Imagine you're in a situation where you'd like to use Discord on the Streaming PC, rather than the gaming PC. This would mean sending the Chat Mic to the Streaming PC, as well as receiving and routing discord audio. Fortunately, this is all quite simple.
 
@@ -72,3 +82,6 @@ When done, your routing should look a little like this (I've removed my original
 
 Then on the Streaming PC, connect Discord up to the Link channels we defined previously:
 
+<img width="740" height="163" alt="image" src="https://github.com/user-attachments/assets/e3a847d6-3876-4da8-9cb7-8b33abdcbdc9" />
+
+And that's it. Discord audio travels between the gaming and Streaming PC, but routing and volume is managed in Pipeweaver.
