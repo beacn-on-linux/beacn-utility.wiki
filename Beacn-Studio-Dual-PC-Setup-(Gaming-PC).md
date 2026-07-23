@@ -31,8 +31,8 @@ Pipeweaver is a mixer which provides application routing and audio handling unde
 
 The first thing we need to do is attach our Studio to the Audio Tree, and correctly configure the Defaults. On the Microphone Source flashing icon, select the Beacn Studio Mic, then on Headphones select the Beacn Studio Headphones:
 
-<img width="535" height="506" alt="image" src="https://github.com/user-attachments/assets/2e904a8e-c8db-4bdf-9138-47fde0ac9f37" />
-<img width="466" height="506" alt="image" src="https://github.com/user-attachments/assets/34735ec7-5916-4143-b179-77043beb6396" />
+<img width="435" height="400" alt="image" src="https://github.com/user-attachments/assets/2e904a8e-c8db-4bdf-9138-47fde0ac9f37" />
+<img width="366" height="400" alt="image" src="https://github.com/user-attachments/assets/34735ec7-5916-4143-b179-77043beb6396" />
 
 Then on the lower half 'Applications' tab, change the default devices to be Pipeweaver System, and Pipeweaver Chat Mic:
 
